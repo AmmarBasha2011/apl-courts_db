@@ -1,20 +1,20 @@
 {
-  "name": "courts_db",
-  "package": "courts-db",
-  "version": "1.0.0",
-  "title": "مكتبة courts_db — مكتبة courts_db للغة APL للغة APL",
-  "description": "مكتبة courts_db للغة APL. كلمات عربية للغة APL تلف حزمة courts_db.",
-  "entry": "courts_db_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "courts-db"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "courts_db"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-courts_db"
+ "name": "courts_db",
+ "package": "courts-db",
+ "version": "1.0.0",
+ "title": "مكتبة courts_db للغة APL",
+ "description": "مكتبة courts_db للغة APL. كلمات عربية للغة APL تلف حزمة courts_db.",
+ "entry": "courts_db_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "courts-db"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "courts_db"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-courts_db"
 }
