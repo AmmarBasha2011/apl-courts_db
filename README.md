@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة courts_db للغة APL
 
 مكتبة courts_db للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `courts_db`.
